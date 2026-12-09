@@ -1,15 +1,20 @@
-# Versions installed and tested locally (Python 3.11.9, Windows, CPU):
-# Stage 1 (data pipeline) and Stage 2 (tiny CPU training/evaluation check).
+# Versions installed and tested locally (Python 3.11.9, Windows):
+# Stages 1-3 (data pipeline, tiny CPU training check, detection and tracking).
 numpy==2.4.6
 pillow==13.0.0
 PyYAML==6.0.4
 pytest==9.2.0
-torch==2.15.0          # tested with the +cpu build; on a GPU machine install the CUDA build of the same version
-torchvision==0.29.2
+# torch/torchvision: tested with the CUDA 13.2 builds on an RTX 2060 (Windows), installed with
+#   pip install torch==2.15.0+cu132 torchvision==0.29.1+cu132 --index-url https://download.pytorch.org/whl/cu132
+# Plain `pip install -r requirements.txt` gets the default build of the same versions.
+torch==2.15.0
+torchvision==0.29.1
 ultralytics==8.4.231
 opencv-python==5.1.0.95
 matplotlib==3.11.2
 nbformat==5.11.1       # notebook generation and validation
+scikit-learn==1.9.1    # Stage 3: team K-Means
+lap==0.5.14            # Stage 3: ByteTrack linear assignment
 
 # Remaining stack, pinned when first installed and tested in later stages:
-# scikit-learn, supervision, pandas, plotly, streamlit, imageio-ffmpeg
+# supervision, pandas, plotly, streamlit, imageio-ffmpeg

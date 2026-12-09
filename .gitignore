@@ -20,3 +20,6 @@ outputs/training/
 # Pretrained weights downloaded by Ultralytics into the working directory
 /yolo11n.pt
 /yolo26n.pt
+
+# Trained weights stay local (not committed)
+models/*.pt
