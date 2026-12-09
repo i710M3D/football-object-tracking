@@ -1,0 +1,3 @@
+# Kaggle keeps its preinstalled PyTorch, NumPy, Pillow, PyYAML, OpenCV and Matplotlib
+# (not re-pinned, to avoid breaking its CUDA torch build).
+ultralytics==8.4.231

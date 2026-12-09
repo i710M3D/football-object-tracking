@@ -1,0 +1,22 @@
+# Environments
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Data (never committed)
+data/raw/
+data/processed/
+
+# Generated outputs (small README examples may be force-added)
+outputs/videos/*
+outputs/analytics/*
+outputs/reports/*
+!outputs/**/.gitkeep
+
+# Ultralytics run folders
+runs/
+outputs/training/
+# Pretrained weights downloaded by Ultralytics into the working directory
+/yolo11n.pt
+/yolo26n.pt

@@ -1,0 +1,15 @@
+# Versions installed and tested locally (Python 3.11.9, Windows, CPU):
+# Stage 1 (data pipeline) and Stage 2 (tiny CPU training/evaluation check).
+numpy==2.4.6
+pillow==13.0.0
+PyYAML==6.0.4
+pytest==9.2.0
+torch==2.15.0          # tested with the +cpu build; on a GPU machine install the CUDA build of the same version
+torchvision==0.29.2
+ultralytics==8.4.231
+opencv-python==5.1.0.95
+matplotlib==3.11.2
+nbformat==5.11.1       # notebook generation and validation
+
+# Remaining stack, pinned when first installed and tested in later stages:
+# scikit-learn, supervision, pandas, plotly, streamlit, imageio-ffmpeg
