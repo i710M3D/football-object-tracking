@@ -20,5 +20,5 @@ supervision==0.33.1    # Stage 4: drawing
 imageio-ffmpeg==0.8.2  # Stage 4: H.264 export (bundles ffmpeg)
 pandas==3.1.2          # Stage 4: CSV and analytics
 
-# Remaining stack, pinned when first installed and tested in later stages:
-# plotly, streamlit
+streamlit==1.68.0      # Stage 5: dashboard
+plotly==7.2.0          # Stage 5: charts

@@ -150,3 +150,12 @@ TRACKS_CSV, BALL_CSV, SUMMARY_JSON = "tracks.csv", "ball.csv", "summary.json"
 VIDEO_CODEC = "libx264"
 VIDEO_OUTPUT_PARAMS = ["-crf", "23", "-preset", "veryfast", "-movflags", "+faststart"]
 SHORT_TRACK_SECONDS = 1.0
+
+# ------------------------------------------------------------------------- dashboard (Stage 5)
+SAMPLE_VIDEOS_DIR = RAW_DIR / "clips"           # videos offered as samples (gitignored)
+VIDEO_EXTENSIONS = (".mp4", ".mov", ".mkv", ".avi", ".webm")
+METRICS_FILES = {t: REPORTS_DIR / f"results_{t}" / f"metrics_{t}.json" for t in TARGETS}
+# Chart colours follow the video's categories; referee uses a darker yellow that stays
+# readable on white (palette checked for lightness, chroma and colour-blind separation).
+CHART_COLORS = {"A": "#1E88E5", "B": "#E53935", "unknown": "#9E9E9E", "referee": "#C9A000",
+                "player": "#1E88E5", "detected": "#2E7D32", "estimated": "#81C784", "lost": "#BDBDBD"}
