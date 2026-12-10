@@ -16,5 +16,9 @@ nbformat==5.11.1       # notebook generation and validation
 scikit-learn==1.9.1    # Stage 3: team K-Means
 lap==0.5.14            # Stage 3: ByteTrack linear assignment
 
+supervision==0.33.1    # Stage 4: drawing
+imageio-ffmpeg==0.8.2  # Stage 4: H.264 export (bundles ffmpeg)
+pandas==3.1.2          # Stage 4: CSV and analytics
+
 # Remaining stack, pinned when first installed and tested in later stages:
-# supervision, pandas, plotly, streamlit, imageio-ffmpeg
+# plotly, streamlit

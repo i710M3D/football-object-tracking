@@ -138,3 +138,15 @@ TEAM_LABELS = ("A", "B")
 BALL_MAX_GAP_SECONDS = 0.5       # estimate this long without a detection, then lost
 BALL_MAX_SPEED_FRAC = 0.03       # max plausible move per frame, as a fraction of frame width
 BALL_DISTANCE_WEIGHT = 0.5       # candidate score = conf - weight * dist / gate
+
+# ---------------------------------------------------------------- video output and analytics (Stage 4)
+# One fixed colour per category (team colours are labels, not the real shirt colours).
+DRAW_COLORS = {"A": "#1E88E5", "B": "#E53935", "unknown": "#9E9E9E", "referee": "#FDD835", "ball": "#00E676"}
+DRAW_LABEL_SCALE = 0.4
+BALL_TRAIL_SECONDS = 1.0
+VIDEO_NAME = "annotated.mp4"
+TRACKS_CSV, BALL_CSV, SUMMARY_JSON = "tracks.csv", "ball.csv", "summary.json"
+# H.264 through imageio-ffmpeg, so the MP4 plays in browsers (OpenCV's mp4v often does not).
+VIDEO_CODEC = "libx264"
+VIDEO_OUTPUT_PARAMS = ["-crf", "23", "-preset", "veryfast", "-movflags", "+faststart"]
+SHORT_TRACK_SECONDS = 1.0
