@@ -23,3 +23,6 @@ outputs/training/
 
 # Trained weights stay local (not committed)
 models/*.pt
+
+# Private notes
+PLAN.md
