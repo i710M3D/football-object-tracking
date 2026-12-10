@@ -1,5 +1,5 @@
 # Versions installed and tested locally (Python 3.11.9, Windows):
-# Stages 1-3 (data pipeline, tiny CPU training check, detection and tracking).
+# Stages 1-5 (data pipeline, training check, detection, tracking, video output, dashboard).
 numpy==2.4.6
 pillow==13.0.0
 PyYAML==6.0.4
